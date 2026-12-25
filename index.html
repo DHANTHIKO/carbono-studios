@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https://api.github.com; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Carbono Studios · Plugins de audio</title>
+<link rel="icon" href="assets/icon.png"><link rel="stylesheet" href="site.css">
+<script defer src="catalog.js"></script><script defer src="downloads.js"></script><script defer src="site.js"></script>
+</head>
+<body>
+<header><a class="logo" href="#inicio"><img src="assets/carbono_logo_white.png" alt="Carbono Studios"></a>
+<nav id="nav"><a href="#plugins" id="libraryLink">Plugins</a><a href="#access">Carbono Access</a><a href="#ayuda">Soporte</a></nav>
+<button class="login" id="login"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8.5 6 0 0 1 16 0v2"/></svg><span>Mi cuenta</span></button>
+<button id="menu" aria-label="Menú" aria-expanded="false">☰</button></header>
+<main>
+<section id="inicio">
+<canvas id="wave" aria-hidden="true"></canvas>
+<div class="feature">
+<div class="copy" aria-live="polite"><div class="eyebrow" id="badge">NUEVO PLUGIN</div>
+<h1 id="title">Maximus EQ</h1>
+<p id="tag">32 bandas dinámicas y un asistente que aprende de tu voz en cuatro segundos.</p>
+<div class="actions"><a class="cta" href="#access">Descargar Carbono Access</a><button id="details">Ver producto</button></div>
+</div>
+<button class="shot" id="shot" aria-label="Ampliar la interfaz"><img src="assets/maximus.png" alt="Interfaz de Maximus EQ" id="hero"></button>
+</div>
+<div class="switch"><button data-slide="0" aria-pressed="true">Maximus EQ</button><button data-slide="1" aria-pressed="false">ImmersiveArmory</button></div>
+</section>
+<section id="access">
+<div class="wrap access"><img class="appicon" src="assets/icon.png" alt="">
+<div><span class="eyebrow">DESCARGAS · VERSIÓN 1.6.3</span><h2>Carbono Access</h2>
+<p>Instala y actualiza tus plugins desde una sola aplicación. Inicia sesión en Carbono Access para gestionar tus productos.</p></div>
+<div class="downloads" id="downloads"></div></div>
+<div class="wrap release"><div><span class="eyebrow">MACOS Y WINDOWS</span><h3>Novedades de la suite</h3>
+<a href="https://github.com/DHANTHIKO/carbono-access-updates/releases/latest">Ver la actualización ↗</a></div>
+<div class="changes">
+<div><b>PVOX <small>1.3.1</small></b><p>La saturación en paralelo y el bypass mantienen la señal alineada.</p></div>
+<div><b>SUPER CUT <small>1.1.1</small></b><p>El bypass conserva la compensación de latencia del lookahead.</p></div>
+<div><b>IMPACT <small>1.1.1</small></b><p>El sonido inicial está listo para la primera nota MIDI.</p></div>
+<div><b>NU SCRATCH <small>1.1.1</small></b><p>Menos aliasing en dientes de sierra y ondas cuadradas del banco interno.</p></div>
+<div><b>MidiTheory Synth <small>1.2.1</small></b><p>Menos aliasing en los osciladores de acordes y melodías.</p></div>
+</div></div>
+</section>
+<section class="wrap" id="plugins">
+<div class="sectiontitle"><div><h2 id="libraryTitle">Plugins</h2><p id="libraryInfo" hidden></p></div><label><span class="sr">Buscar por nombre o categoría</span><input type="search" id="search" aria-label="Buscar por nombre o categoría" placeholder="Buscar plugins"></label></div>
+<div id="grid"></div></section>
+<section id="ayuda"><div class="wrap support"><h2>Soporte</h2><div>
+<details><summary>¿Cómo instalo los plugins?</summary><p>Descarga Carbono Access para tu sistema, instala la aplicación e inicia sesión. Elige tus plugins y formatos en el catálogo. Vuelve a abrir tu DAW para que detecte los cambios.</p></details>
+<details><summary>¿Qué formato necesito?</summary><p>Para Logic Pro en Mac elige Audio Units (AU). Si tu DAW admite VST3, puedes usarlo en Mac o Windows. El uso de AAX en Pro Tools requiere una firma válida de Avid.</p></details>
+<details><summary>¿Dónde encuentro mi actualización?</summary><p>En Carbono Access abre Ajustes y selecciona Buscar actualizaciones. Actualiza primero la aplicación para ver los productos más recientes.</p></details>
+<details><summary>¿Cómo recupero mi contraseña?</summary><p>En la pantalla de inicio de sesión de Carbono Access elige recuperar contraseña. Usa el código que recibirás por correo para establecer una nueva.</p></details>
+</div></div></section>
+</main>
+<footer class="wrap"><a href="#inicio" class="logo"><img src="assets/carbono_logo_white.png" alt="Carbono Studios"></a><span>© 2026 Carbono Studios</span><a href="#access">Descargas</a></footer>
+<dialog id="product"><button class="close" aria-label="Cerrar">×</button><div id="productBody"></div><a href="#access" class="cta" id="get">Descargar Carbono Access</a></dialog>
+<dialog id="zoom"><button class="close" aria-label="Cerrar">×</button><img id="zoomImage" alt="Interfaz del plugin"></dialog>
+<dialog id="account"><button class="close" aria-label="Cerrar">×</button>
+<span class="eyebrow">CARBONO ACCESS</span><h2>Mi cuenta</h2>
+<p>Abre Carbono Access en tu equipo e inicia sesión para consultar tus productos e instalar las actualizaciones. Si es tu primera vez, puedes crear tu cuenta desde la aplicación.</p>
+<a class="cta" id="accountGet" href="#access">Descargar Carbono Access</a></dialog>
+</body></html>
