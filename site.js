@@ -30,9 +30,9 @@ new ResizeObserver(art).observe($('inicio'));
 function showSlide(i){
  position=i;const p=products[i];
  $('hero').src=heroImages[i];$('hero').alt='Interfaz de '+p.name;
- $('badge').textContent=i?'ACTUALIZACIÓN  ·  '+p.version:'NUEVO PLUGIN';
+ $('badge').textContent='ACTUALIZACIÓN  ·  '+p.version;
  $('title').textContent=p.name;$('title').classList.toggle('long',!!i);
- $('tag').textContent=i?'Lleva tus efectos estéreo a mezclas inmersivas. Controla hasta 128 canales por grupos.':'32 bandas dinámicas y un asistente que aprende de tu voz en cuatro segundos.';
+ $('tag').textContent=i?'Lleva tus efectos estéreo a mezclas inmersivas. Controla hasta 128 canales por grupos.':'64 bandas dinámicas, 16 tipos de filtro y una guía visual para ajustar el ancho de cada banda.';
  document.querySelectorAll('[data-slide]').forEach((b,n)=>b.setAttribute('aria-pressed',String(n===i)));
  art();
 }

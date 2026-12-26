@@ -106,9 +106,9 @@ const catalog=[
  {
   "name": "Maximus EQ",
   "category": "Ecualización",
-  "version": "0.9.4",
-  "description": "Siete filtros, procesamiento Mid/Side y perfiles de voz. Aprende de una toma, ajusta las bandas y escucha la diferencia con Delta.",
-  "tagline": "Ecualización dinámica de 32 bandas con análisis vocal.",
+  "version": "0.9.5",
+  "description": "Dieciséis tipos de filtro, procesamiento Mid/Side y perfiles de voz. Aprende de una toma, ajusta las bandas y escucha la diferencia con Delta.",
+  "tagline": "Ecualización dinámica de 64 bandas, 16 filtros y análisis vocal.",
   "id": "maximuseq"
  },
  {
